@@ -1,0 +1,16 @@
+Date,Product,Category,Price,Quantity Sold,Total Sales
+2025-01-05,Laptop,Electronics,55000,2,110000
+2025-01-12,Headphones,Electronics,2000,10,20000
+2025-01-18,T-Shirt,Clothing,800,15,12000
+2025-02-03,Jeans,Clothing,1800,8,14400
+2025-02-10,Coffee Maker,Home Appliances,4500,4,18000
+2025-02-19,Smartphone,Electronics,25000,3,75000
+2025-03-04,Mixer Grinder,Home Appliances,3200,,16000
+2025-03-11,Sneakers,Footwear,3000,6,18000
+2025-03-22,Jacket,Clothing,2500,5,
+2025-04-02,Laptop,Electronics,55000,3,165000
+2025-04-14,Sandals,Footwear,1200,12,14400
+2025-04-25,Headphones,Electronics,2000,14,28000
+2025-05-06,Smartphone,Electronics,25000,4,100000
+2025-05-15,T-Shirt,Clothing,800,20,16000
+2025-05-24,Coffee Maker,Home Appliances,4500,5,22500
